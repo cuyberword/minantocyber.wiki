@@ -1,0 +1,2 @@
+Welcome to the minantocyber wiki!
+Hacker adalah seseorang yang mempunyai pengalaman dalam programer apakah Anda sedang mencari informasi tentang programer untuk mengetahui segala sesuatu di dalam google play store 
