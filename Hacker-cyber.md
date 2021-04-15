@@ -1,0 +1,1 @@
+Hacker cyber adalah seseorang progam er yang ahli dalam duni coding atupun programer dan di juga di sebut hacker yang handal sekalipaun di melimilki dalam hacker diiaa punya bisa meretas satu metin juga bl bisa ia lapas kan ya saya inggin jadi orogaraem seperti dia yang bisa proganrang atau pun coding `ya `
